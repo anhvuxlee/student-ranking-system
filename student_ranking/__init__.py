@@ -1,0 +1,1 @@
+"""Student Ranking System package."""

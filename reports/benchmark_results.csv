@@ -1,0 +1,19 @@
+dataset_size,operation,average_time_ms,trials
+100,Hash Table lookup,0.000764,30
+100,Linear scan lookup,0.002328,30
+100,Merge Sort ranking,0.133842,30
+100,Python sorted() baseline,0.020092,30
+100,Max-Heap Top-K,0.048879,30
+100,Full sort Top-K baseline,0.019891,30
+1000,Hash Table lookup,0.000751,30
+1000,Linear scan lookup,0.018454,30
+1000,Merge Sort ranking,1.881935,30
+1000,Python sorted() baseline,0.327862,30
+1000,Max-Heap Top-K,0.358814,30
+1000,Full sort Top-K baseline,0.325937,30
+10000,Hash Table lookup,0.000789,30
+10000,Linear scan lookup,0.169482,30
+10000,Merge Sort ranking,24.538503,30
+10000,Python sorted() baseline,4.20501,30
+10000,Max-Heap Top-K,3.41476,30
+10000,Full sort Top-K baseline,4.210879,30

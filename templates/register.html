@@ -1,0 +1,74 @@
+
+{% extends 'auth_base.html' %}
+
+{% block title %}
+  Create account | Student Ranking
+{% endblock %}
+
+{% block heading %}
+  Create your account
+{% endblock %}
+
+{% block subtitle %}
+  Your records will be private to your account.
+{% endblock %}
+
+{% block content %}
+  <form
+    novalidate
+    method="post"
+    action="{{ url_for('register_post') }}"
+    class="auth-form"
+  >
+    <label>
+      Username
+      <input
+        name="username"
+        value="{{ username|default('') }}"
+        autocomplete="username"
+        minlength="3"
+        maxlength="24"
+        placeholder="Choose a username"
+        required
+        autofocus
+      >
+    </label>
+
+    <small class="field-hint">
+      3–24 characters: letters, numbers, dots, underscores or hyphens.
+    </small>
+
+    <label>
+      Password
+      <input
+        type="password"
+        name="password"
+        autocomplete="new-password"
+        minlength="8"
+        placeholder="At least 8 characters"
+        required
+      >
+    </label>
+
+    <label>
+      Confirm password
+      <input
+        type="password"
+        name="confirm_password"
+        autocomplete="new-password"
+        minlength="8"
+        placeholder="Enter your password again"
+        required
+      >
+    </label>
+
+    <button class="btn btn-primary auth-submit" type="submit">
+      Create account <span>→</span>
+    </button>
+  </form>
+
+  <p class="auth-switch">
+    Already have an account?
+    <a href="{{ url_for('login') }}">Log in</a>
+  </p>
+{% endblock %}
